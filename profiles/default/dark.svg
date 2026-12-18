@@ -1,0 +1,379 @@
+
+<svg width="800" height="602" viewBox="0 0 800 602" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&amp;family=Teko:wght@500;600;700&amp;family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&amp;family=Fira+Code:wght@300..700&amp;family=Inter+Tight:ital,wght@0,100..900;1,100..900&amp;family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&amp;family=Outfit:wght@100..900&amp;family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&amp;family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Roboto:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap');
+
+    * {
+      box-sizing: border-box;
+    }
+
+    text {
+      user-select: none;
+    }
+
+    .gitascii-canvas-bg {
+      fill: #0d1117;
+      transition: fill 0.3s ease;
+    }
+
+    @media (prefers-color-scheme: light) {
+      .gitascii-canvas-bg {
+        fill: #ffffff !important;
+      }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .gitascii-canvas-bg {
+        fill: #0d1117 !important;
+      }
+    }
+  </style>
+
+  <rect class="" width="800" height="602" fill="#060606" rx="0" />
+
+  
+    <g transform="translate(0, 0)" id="widget-widget_1786925881066_0">
+
+      
+      
+      <rect class="" x="0" y="0" width="800" height="90" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      
+      <text x="6" y="14" font-family="'JetBrains Mono', monospace" font-size="10" fill="#c5ff4a">+</text>
+      <text x="788" y="14" font-family="'JetBrains Mono', monospace" font-size="10" fill="#c5ff4a">+</text>
+    
+      
+    <text x="24" y="44" font-family="'JetBrains Mono', monospace" font-size="28" font-weight="300" fill="#e5e5e5">Mekdes Assefa</text>
+    <text x="24" y="72" font-family="'JetBrains Mono', monospace" font-size="14" fill="#c5ff4a">@Mekd422</text>
+    <text x="776" y="44" text-anchor="end" font-family="'Inter Tight', sans-serif" font-size="12" fill="#7a7a7a">[ AAIT ]</text>
+  
+  
+    </g>
+  
+
+    <g transform="translate(296, 106)" id="widget-widget_1786925881066_2">
+
+      
+      
+      <rect class="" x="0" y="0" width="504" height="280" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      
+      <text x="6" y="14" font-family="'JetBrains Mono', monospace" font-size="10" fill="#c5ff4a">+</text>
+      <text x="492" y="14" font-family="'JetBrains Mono', monospace" font-size="10" fill="#c5ff4a">+</text>
+    
+      <text x="12" y="20" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Mekd422@github </tspan><tspan fill="#3d444d">────────────────────────────────────────</tspan></text>
+<text x="12" y="38" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Uptime: </tspan><tspan fill="#484f58">..............................</tspan><tspan fill="#c9d1d9"> 2 years, 19 days</tspan></text>
+<text x="12" y="56" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Company: </tspan><tspan fill="#484f58">.........................................</tspan><tspan fill="#c9d1d9"> AAIT</tspan></text>
+<text x="12" y="74" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Languages: </tspan><tspan fill="#484f58">...</tspan><tspan fill="#c9d1d9"> TypeScript, Python, Jupyter Notebook, J…</tspan></text>
+<text x="12" y="100" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> Contact </tspan><tspan fill="#3d444d">───────────────────────────────────────────────</tspan></text>
+<text x="12" y="118" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. GitHub: </tspan><tspan fill="#484f58">............................</tspan><tspan fill="#c9d1d9"> github.com/Mekd422</tspan></text>
+<text x="12" y="144" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#3d444d">─</tspan><tspan fill="#58a6ff"> GitHub Stats </tspan><tspan fill="#3d444d">──────────────────────────────────────────</tspan></text>
+<text x="12" y="162" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Repos: </tspan><tspan fill="#484f58">...............</tspan><tspan fill="#79c0ff"> 65</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Stars: </tspan><tspan fill="#484f58">................</tspan><tspan fill="#79c0ff"> 0</tspan></text>
+<text x="12" y="180" font-family="'Consolas', 'Menlo', 'DejaVu Sans Mono', 'JetBrains Mono', monospace" xml:space="preserve" font-size="14"><tspan fill="#ffa657">. Commits: </tspan><tspan fill="#484f58">............</tspan><tspan fill="#79c0ff"> 790</tspan><tspan fill="#3d444d"> | </tspan><tspan fill="#ffa657">. Followers: </tspan><tspan fill="#484f58">...........</tspan><tspan fill="#79c0ff"> 14</tspan></text>
+  
+    </g>
+  
+
+    <g transform="translate(8, 402)" id="widget-widget_1786925881066_3">
+
+      
+      
+      <rect class="" x="0" y="0" width="624" height="184" fill="#060606" stroke="#252525" stroke-width="1" rx="0" />
+      
+      <text x="6" y="14" font-family="'JetBrains Mono', monospace" font-size="10" fill="#c5ff4a">+</text>
+      <text x="612" y="14" font-family="'JetBrains Mono', monospace" font-size="10" fill="#c5ff4a">+</text>
+    
+      
+    <text x="24" y="32" font-family="'Inter Tight', sans-serif" font-size="11" font-weight="500" fill="#7a7a7a" letter-spacing="2">[ TOP LANGUAGES ]</text>
+    <rect x="24" y="52" width="158.56179775280899" height="8" fill="#f1e05a" rx="2" /><rect x="182.56179775280899" y="52" width="80.89887640449439" height="8" fill="#3178c6" rx="2" /><rect x="263.4606741573034" y="52" width="80.89887640449439" height="8" fill="#e34c26" rx="2" /><rect x="344.3595505617978" y="52" width="77.6629213483146" height="8" fill="#3572A5" rx="2" /><rect x="422.02247191011236" y="52" width="67.95505617977528" height="8" fill="#c5ff4a" rx="2" /><rect x="489.97752808988764" y="52" width="67.95505617977528" height="8" fill="#563d7c" rx="2" /><rect x="557.9325842696629" y="52" width="22.651685393258425" height="8" fill="#239120" rx="2" /><rect x="580.5842696629213" y="52" width="19.41573033707865" height="8" fill="#A97BFF" rx="2" />
+      <g transform="translate(24, 80)">
+        <circle cx="6" cy="-4" r="4" fill="#f1e05a" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">JavaScript <tspan fill="#7a7a7a">28%</tspan></text>
+      </g>
+    
+      <g transform="translate(312, 80)">
+        <circle cx="6" cy="-4" r="4" fill="#3178c6" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">TypeScript <tspan fill="#7a7a7a">14%</tspan></text>
+      </g>
+    
+      <g transform="translate(24, 104)">
+        <circle cx="6" cy="-4" r="4" fill="#e34c26" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">HTML <tspan fill="#7a7a7a">14%</tspan></text>
+      </g>
+    
+      <g transform="translate(312, 104)">
+        <circle cx="6" cy="-4" r="4" fill="#3572A5" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Python <tspan fill="#7a7a7a">13%</tspan></text>
+      </g>
+    
+      <g transform="translate(24, 128)">
+        <circle cx="6" cy="-4" r="4" fill="#c5ff4a" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Jupyter Notebook <tspan fill="#7a7a7a">12%</tspan></text>
+      </g>
+    
+      <g transform="translate(312, 128)">
+        <circle cx="6" cy="-4" r="4" fill="#563d7c" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">CSS <tspan fill="#7a7a7a">12%</tspan></text>
+      </g>
+    
+      <g transform="translate(24, 152)">
+        <circle cx="6" cy="-4" r="4" fill="#239120" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">C# <tspan fill="#7a7a7a">4%</tspan></text>
+      </g>
+    
+      <g transform="translate(312, 152)">
+        <circle cx="6" cy="-4" r="4" fill="#A97BFF" />
+        <text x="16" y="0" font-family="'Inter Tight', sans-serif" font-size="12" fill="#e5e5e5">Kotlin <tspan fill="#7a7a7a">3%</tspan></text>
+      </g>
+    
+  
+  
+    </g>
+  
+
+    <g transform="translate(8, 106)" id="widget-widget_1786925974935">
+
+      
+      
+      
+      
+      <svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 370 400" preserveAspectRatio="xMidYMid meet" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<defs><linearGradient id="portrait-bg-widget_1786925974935" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#060606"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
+<rect width="370" height="400" rx="12" fill="url(#portrait-bg-widget_1786925974935)"/>
+<rect x="0.5" y="0.5" width="369" height="399" rx="12" fill="none" stroke="#252525" stroke-width="1"/>
+<line x1="0" y1="30" x2="370" y2="30" stroke="#252525"/>
+<circle cx="20" cy="15" r="5" fill="#ff5f56"/>
+<circle cx="36" cy="15" r="5" fill="#ffbd2e"/>
+<circle cx="52" cy="15" r="5" fill="#27c93f"/>
+<text x="185" y="19" fill="#7d8590" font-size="12" text-anchor="middle">Mekd422@github: ~$ ./portrait.sh</text>
+<clipPath id="r-widget_1786925974935-0"><rect x="20" y="37.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.000s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-0)"><text xml:space="preserve" x="20" y="40.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                                                                                                                                      </text></g>
+<rect y="38.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.000s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.000s"/><set attributeName="opacity" to="0" begin="0.110s"/></rect>
+<clipPath id="r-widget_1786925974935-1"><rect x="20" y="41.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.110s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-1)"><text xml:space="preserve" x="20" y="44.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                                    .&apos;,===^___,^;;&gt;;&gt;;&gt;;;===;;&lt;&lt;&lt;&gt;&lt;&lt;&lt;&gt;;^,,=;&gt;&gt;&gt;^&apos;`                                                    </text></g>
+<rect y="42.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.110s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.110s"/><set attributeName="opacity" to="0" begin="0.220s"/></rect>
+<clipPath id="r-widget_1786925974935-2"><rect x="20" y="45.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.220s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-2)"><text xml:space="preserve" x="20" y="48.7" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                              `&apos;_=;^_;!+&lt;&lt;&lt;;^:::,,^=^=^^^,^,^^^=;;=;=,,_^&gt;!!r!cc&gt;=&gt;&gt;=_-`                                              </text></g>
+<rect y="46.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.220s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.220s"/><set attributeName="opacity" to="0" begin="0.330s"/></rect>
+<clipPath id="r-widget_1786925974935-3"><rect x="20" y="49.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.330s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-3)"><text xml:space="preserve" x="20" y="53.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                         `.:,,_;&lt;!+r;,,=;^,_-.                         `.&apos;,;;&gt;&gt;=^!/!r!&gt;,=^:.                                          </text></g>
+<rect y="50.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.330s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.330s"/><set attributeName="opacity" to="0" begin="0.440s"/></rect>
+<clipPath id="r-widget_1786925974935-4"><rect x="20" y="54.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.440s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-4)"><text xml:space="preserve" x="20" y="57.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                      -,^^^&gt;;&gt;;,,==,-``                              `        ``.:;&gt;;=;+&lt;!&lt;;;=_.                                      </text></g>
+<rect y="55.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.440s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.440s"/><set attributeName="opacity" to="0" begin="0.550s"/></rect>
+<clipPath id="r-widget_1786925974935-5"><rect x="20" y="58.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.550s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-5)"><text xml:space="preserve" x="20" y="61.5" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                  `:^^&gt;!;!;_^,&apos;.`             `  `  `  `  `  ` ` ` `    `  `     `   `&apos;_=^=!!+r&gt;;,-                                   </text></g>
+<rect y="59.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.550s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.550s"/><set attributeName="opacity" to="0" begin="0.660s"/></rect>
+<clipPath id="r-widget_1786925974935-6"><rect x="20" y="62.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.660s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-6)"><text xml:space="preserve" x="20" y="65.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                               `:,^+&lt;!;^^,.`        `   `  `         `   ` ```` ` `  ` `    ` ` `  ` `   `._=;&gt;c&lt;c&lt;=^-`                               </text></g>
+<rect y="63.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.660s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.660s"/><set attributeName="opacity" to="0" begin="0.770s"/></rect>
+<clipPath id="r-widget_1786925974935-7"><rect x="20" y="66.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.770s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-7)"><text xml:space="preserve" x="20" y="70.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                            `:^^&lt;=&gt;^^,-                       `  ` `  ```....`.......``````      `    `       .,;;+&lt;!+=^.                             </text></g>
+<rect y="67.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.770s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.770s"/><set attributeName="opacity" to="0" begin="0.880s"/></rect>
+<clipPath id="r-widget_1786925974935-8"><rect x="20" y="71.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.880s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-8)"><text xml:space="preserve" x="20" y="74.3" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                          .,^+;+^,:``             `   `   `` ` ```````...-..``.....--...-.`.``` `  ` ` ` ` ` `  ``:^;!+c+;:`                          </text></g>
+<rect y="72.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.880s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.880s"/><set attributeName="opacity" to="0" begin="0.990s"/></rect>
+<clipPath id="r-widget_1786925974935-9"><rect x="20" y="75.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="0.990s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-9)"><text xml:space="preserve" x="20" y="78.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                        -,;&lt;&lt;;^:`        `    `     `   ` ``````...........```.........`..--..``` ` `   ` `  ` `   ``:=&lt;c&lt;r;_.                        </text></g>
+<rect y="76.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="0.990s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="0.990s"/><set attributeName="opacity" to="0" begin="1.100s"/></rect>
+<clipPath id="r-widget_1786925974935-10"><rect x="20" y="79.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.100s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-10)"><text xml:space="preserve" x="20" y="82.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                      &apos;,;,;^_.              `   `     ``` ````..`.`.`...&apos;-.```````.`..`..-.-..-..`` ` ` `  ` `  ``    ``,;+&lt;!&gt;,.                      </text></g>
+<rect y="80.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.100s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.100s"/><set attributeName="opacity" to="0" begin="1.210s"/></rect>
+<clipPath id="r-widget_1786925974935-11"><rect x="20" y="83.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.210s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-11)"><text xml:space="preserve" x="20" y="87.1" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                    &apos;,;==,-`          `   `       ` ```````````....`..`&apos;,_.   ```..```.--.------&apos;--`` ` ` ` ` ` ` ``` ` ``&apos;=&lt;!r&lt;,`                    </text></g>
+<rect y="84.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.210s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.210s"/><set attributeName="opacity" to="0" begin="1.320s"/></rect>
+<clipPath id="r-widget_1786925974935-12"><rect x="20" y="88.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.320s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-12)"><text xml:space="preserve" x="20" y="91.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                  -_==^,.          `    `    ` `  ```````.`````````````:=^:` `  ```..-&apos;.`---.&apos;-&apos;-&apos;:&apos;.`` ` ` ` ` `   ` ` ` ` -^&lt;+r&gt;:`                  </text></g>
+<rect y="89.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.320s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.320s"/><set attributeName="opacity" to="0" begin="1.430s"/></rect>
+<clipPath id="r-widget_1786925974935-13"><rect x="20" y="92.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.430s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-13)"><text xml:space="preserve" x="20" y="95.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                `_,_,_.         ` ``  `    `    ```.`````.--.``.``` ``-=+&lt;_`  ` ````.--&apos;&apos;:--&apos;--&apos;&apos;-&apos;:,:``` `` ` ` ``` `` `` `` .^&lt;&gt;!;-                 </text></g>
+<rect y="93.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.430s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.430s"/><set attributeName="opacity" to="0" begin="1.540s"/></rect>
+<clipPath id="r-widget_1786925974935-14"><rect x="20" y="96.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.540s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-14)"><text xml:space="preserve" x="20" y="99.9" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">               &apos;,,^:.       `    .&lt;c.`   `   ` ` ```````..`..`..``````-=&lt;&gt;,-.`   ```..-&apos;&apos;::,-&apos;:&apos;&apos;&apos;&apos;:_^,.`` `````` ` ` `` `` ````-=+&gt;!,`               </text></g>
+<rect y="97.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.540s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.540s"/><set attributeName="opacity" to="0" begin="1.650s"/></rect>
+<clipPath id="r-widget_1786925974935-15"><rect x="20" y="101.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.650s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-15)"><text xml:space="preserve" x="20" y="104.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">             `:^__.       `   ` .+iI*.` `  ` ` `.```` ...`....```:,;+!*zcr&lt;&gt;&gt;=,_&apos;.```..--&apos;_:=&apos;-_&apos;&apos;:&apos;&apos;,=,-`` ` ` `````` `` ``` ````&apos;&gt;+!;.              </text></g>
+<rect y="102.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.650s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.650s"/><set attributeName="opacity" to="0" begin="1.760s"/></rect>
+<clipPath id="r-widget_1786925974935-16"><rect x="20" y="105.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.760s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-16)"><text xml:space="preserve" x="20" y="108.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">            -_:,-`      `      `&apos;rF}?:`  ` ` ``````` `.`.`..` .^!s)F}ff}}}i{C}{(vz+^-`.--&apos;:_,^,._&apos;-:&apos;&apos;_=^-`````` ` ` `````` ``` ```.^&lt;;+&apos;             </text></g>
+<rect y="106.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.760s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.760s"/><set attributeName="opacity" to="0" begin="1.870s"/></rect>
+<clipPath id="r-widget_1786925974935-17"><rect x="20" y="109.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.870s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-17)"><text xml:space="preserve" x="20" y="112.7" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">           &apos;_::.     `     ` `  `-+*&apos;` ` ` ` `````` .`.`... .,!T|ii}331[55YYYjxjYnI(/^.`.&apos;:&apos;_,,_-::&apos;&apos;:,^&lt;=.``````````` ` ` ``````````&apos;&gt;;&lt;,`           </text></g>
+<rect y="110.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.870s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.870s"/><set attributeName="opacity" to="0" begin="1.980s"/></rect>
+<clipPath id="r-widget_1786925974935-18"><rect x="20" y="113.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="1.980s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-18)"><text xml:space="preserve" x="20" y="117.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">          &apos;:_&apos;     `    `     `  ``` ` ``````.```` .```.`` -;/T))J|iiCuZeZY5Znllluu1Cv!:``-:&apos;:__:-&apos;:&apos;&apos;:^=&lt;^.````````````````` ````````.=&gt;+^`          </text></g>
+<rect y="114.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="1.980s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="1.980s"/><set attributeName="opacity" to="0" begin="2.090s"/></rect>
+<clipPath id="r-widget_1786925974935-19"><rect x="20" y="118.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.090s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-19)"><text xml:space="preserve" x="20" y="121.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">         :&apos;:-         `   ``. ` ` ``` `` ` `.`.```````````&apos;;r/zLT)(i}f1tllltt113II}fCFvr,- -:&apos;-_,,._&apos;&apos;&apos;&apos;=;&lt;_.`````` ````````````` `````.,&lt;&lt;^`         </text></g>
+<rect y="119.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.090s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.090s"/><set attributeName="opacity" to="0" begin="2.200s"/></rect>
+<clipPath id="r-widget_1786925974935-20"><rect x="20" y="122.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.200s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-20)"><text xml:space="preserve" x="20" y="125.5" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">        :&apos;:.   `  `     ` `&apos;;-` `` ````````....```.```` `:&lt;c/z??L7FCC}I133113t313If}fi(vc;- ._:::,,.__::&apos;^,;&apos;`````````` ``` ````````````._;&gt;^`        </text></g>
+<rect y="123.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.200s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.200s"/><set attributeName="opacity" to="0" begin="2.310s"/></rect>
+<clipPath id="r-widget_1786925974935-21"><rect x="20" y="126.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.310s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-21)"><text xml:space="preserve" x="20" y="129.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">       &apos;&apos;:.         ` `  `&apos;&lt;&lt;&gt;-`` ````````.``.`. `.`````&apos;&lt;/ssLvv)7i}}It13Itll[13tlltt3{|)*^.`.:_:__:-_:&apos;:_;&lt;,-```````````````` ``````````._;&lt;^        </text></g>
+<rect y="127.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.310s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.310s"/><set attributeName="opacity" to="0" begin="2.420s"/></rect>
+<clipPath id="r-widget_1786925974935-22"><rect x="20" y="130.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.420s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-22)"><text xml:space="preserve" x="20" y="134.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">      .-&apos;`   ` ` ` `   ` ` &apos;=-` ````````...`.````````  .^rsT)))J(iiiCI3ll3tu[nttllul[nt}7L+:` .__&apos;&apos;_-&apos;:::-;;&lt;:..``````````````````````````.,&gt;&lt;_       </text></g>
+<rect y="131.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.420s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.420s"/><set attributeName="opacity" to="0" begin="2.530s"/></rect>
+<clipPath id="r-widget_1786925974935-23"><rect x="20" y="135.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.530s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-23)"><text xml:space="preserve" x="20" y="138.3" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">     .&apos;-.  `         ` ` ` ` ````````.`.....````````  `-_,;+?7fueZ5olII{11111nxk9hkEx1|?!^^_.` -,,::&apos;.:::::+r;-`.``````````````` ``````````.^;&gt;-      </text></g>
+<rect y="136.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.530s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.530s"/><set attributeName="opacity" to="0" begin="2.640s"/></rect>
+<clipPath id="r-widget_1786925974935-24"><rect x="20" y="139.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.640s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-24)"><text xml:space="preserve" x="20" y="142.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">    `--.     ` ` ` ` ` ` `````````..........`.`````   ``&apos;,&gt;!&lt;=&apos;&apos;&lt;?7Ct[1}ffffle[Fr;^&apos;,+*ssz&gt;,:-.`.___&apos;--&apos;_:-;!!_.``.``.``````````````.```````-=,;.     </text></g>
+<rect y="140.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.640s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.640s"/><set attributeName="opacity" to="0" begin="2.750s"/></rect>
+<clipPath id="r-widget_1786925974935-25"><rect x="20" y="143.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.750s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-25)"><text xml:space="preserve" x="20" y="146.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">    ...` ` `    `  ` ` `` ``````.`.`...----```` ``   `-_&gt;+c/T7{C7z*r*FfII1I137rL7v7|F7vvv)s+&lt;^!Lv*:_&apos;-`.&apos;:::!&gt;=&apos;.`````````````````&apos;&lt;&lt;:```````&apos;;&lt;,     </text></g>
+<rect y="144.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.750s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.750s"/><set attributeName="opacity" to="0" begin="2.860s"/></rect>
+<clipPath id="r-widget_1786925974935-26"><rect x="20" y="147.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.860s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-26)"><text xml:space="preserve" x="20" y="151.1" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">   `..`      ` ` ` `` `````````.`....---.--``````,*+=&apos;_;^;&lt;c?JJ7?zJ))&gt;Jl5unl{)v)srL(F(s)Tz!,&apos;!Cnll?:--..&apos;_:-=;+_...`.````.`-&apos;````&apos;c7Tr&apos;&apos;.````.,;&gt;&apos;    </text></g>
+<rect y="148.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.860s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.860s"/><set attributeName="opacity" to="0" begin="2.970s"/></rect>
+<clipPath id="r-widget_1786925974935-27"><rect x="20" y="152.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="2.970s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-27)"><text xml:space="preserve" x="20" y="155.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">   ```  ` ` ` `  ` `````````......------&apos;-```` `^JFiL;._::`:,:&gt;=rr&lt;&lt;!Ts(}1Iut(s?zz+^.=+&gt;_:^&gt;&gt;:?3lL&apos;....`.:&apos;&apos;:+&lt;^-`.````..:&lt;r=&apos;.`.;Tcv=&apos;&gt;&lt;^-```-=;^`   </text></g>
+<rect y="153.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="2.970s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="2.970s"/><set attributeName="opacity" to="0" begin="3.080s"/></rect>
+<clipPath id="r-widget_1786925974935-28"><rect x="20" y="156.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.080s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-28)"><text xml:space="preserve" x="20" y="159.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">  `.``     `  ` ``` ``````......------&apos;:&apos;..`` ``:c|(?:_;+crr!TJ|{|Jvz/L3Pwa}v{313|7(JJT(7v)zr&gt;^c&gt;. ....`.--&apos;.&gt;;;:..`.`-,css?/_.`:sLJr.^*&lt;*r=&apos;`.,&gt;&gt;-   </text></g>
+<rect y="157.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.080s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.080s"/><set attributeName="opacity" to="0" begin="3.190s"/></rect>
+<clipPath id="r-widget_1786925974935-29"><rect x="20" y="160.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.190s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-29)"><text xml:space="preserve" x="20" y="163.9" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">  ``` ` ` ` ` `` ```````......-----&apos;&apos;&apos;:::-``` ` `&apos;^r;=:+*T7|77{i(|{F|C(uSyPZ}leYjYuIff3[euI(/s+,`  ``..`.&apos;__-_&lt;&lt;,-..`.^LF)?+_``-c7T?:`.,&gt;cz?&lt;-`-;=,`  </text></g>
+<rect y="161.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.190s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.190s"/><set attributeName="opacity" to="0" begin="3.300s"/></rect>
+<clipPath id="r-widget_1786925974935-30"><rect x="20" y="165.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.300s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-30)"><text xml:space="preserve" x="20" y="168.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">  ```  ` ` ` ` ```````.....----&apos;-&apos;&apos;&apos;:::,:.` `` `   `=&gt;*rL7}loyESxe3{F})t2yj2tfe5a6ppV9kS]j5u77s_    `.`.`&apos;,_&apos;.;&gt;&gt;&apos;....;T|J*&lt;:..;v*T=.``_&gt;!/?+&apos;`.,^&gt;.  </text></g>
+<rect y="166.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.300s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.300s"/><set attributeName="opacity" to="0" begin="3.410s"/></rect>
+<clipPath id="r-widget_1786925974935-31"><rect x="20" y="169.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.410s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-31)"><text xml:space="preserve" x="20" y="172.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing"> ``` `  ` ` ````````..`..----&apos;&apos;&apos;:::___,_-``` `   `  .c(?C3l1lnn[n[tf3si[j]]j5ffS9Saya]ESaZZon{*&apos;`  ` `..`._:&apos;.^&lt;&lt;,-....=cL?sc_:zLvr&apos;`.,c+*r;&apos;```:;!,  </text></g>
+<rect y="170.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.410s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.410s"/><set attributeName="opacity" to="0" begin="3.520s"/></rect>
+<clipPath id="r-widget_1786925974935-32"><rect x="20" y="173.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.520s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-32)"><text xml:space="preserve" x="20" y="176.7" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">  `   ` ` `` ``````.`...-.--&apos;&apos;&apos;::__,,,^_.````` ` ``  .zlanoe[oYy]SxiL7FjhVd9xI5oiqdVPqwqSx[ltir-    ```...:::._&lt;;=:-...`-_+!=&apos;+v?s,```:&gt;&lt;=&apos;`````-&gt;&lt;^` </text></g>
+<rect y="174.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.520s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.520s"/><set attributeName="opacity" to="0" begin="3.630s"/></rect>
+<clipPath id="r-widget_1786925974935-33"><rect x="20" y="177.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.630s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-33)"><text xml:space="preserve" x="20" y="181.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">  ` ` ` `` ``````.`....---&apos;&apos;&apos;::__,^^=^=&apos;. .`   `` `   -c}3ICC{{ff|*!z7(1SVOwnt1(Is(uxYYYZ[llIv=`     `..- ::&apos;-.=&gt;&lt;,-.....`.&apos;&apos;^zT7&gt;.```.&apos;.```````-==;. </text></g>
+<rect y="178.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.630s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.630s"/><set attributeName="opacity" to="0" begin="3.740s"/></rect>
+<clipPath id="r-widget_1786925974935-34"><rect x="20" y="182.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.740s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-34)"><text xml:space="preserve" x="20" y="185.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">  ` `` ````````.`....-.---&apos;&apos;::_,,^==;==&apos;`` ``` `.``   `:&lt;zJF}IIC(zLTL!&gt;++?s!v(}[nufF|1[oenlCv+&apos;`   ` ``--.-::-._+&lt;;:--....`.`.^+;.``````````````.^;&lt;&apos; </text></g>
+<rect y="183.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.740s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.740s"/><set attributeName="opacity" to="0" begin="3.850s"/></rect>
+<clipPath id="r-widget_1786925974935-35"><rect x="20" y="186.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.850s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-35)"><text xml:space="preserve" x="20" y="189.5" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">  ` ` ``````......----&apos;&apos;&apos;&apos;::_,,^^=;;&gt;&gt;^.````` ``.``    .,=&lt;/LvT(svF|7LTFii{ll1u5ayoif}|77JJL/&gt;-   ` ``----`&apos;--`&apos;&lt;+&gt;,&apos;-......`.`.````````````````.^&lt;+: </text></g>
+<rect y="187.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.850s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.850s"/><set attributeName="opacity" to="0" begin="3.960s"/></rect>
+<clipPath id="r-widget_1786925974935-36"><rect x="20" y="190.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="3.960s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-36)"><text xml:space="preserve" x="20" y="193.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing"> `&apos;&apos;&apos;&apos;--.-..-.-.---&apos;&apos;&apos;&apos;::__,,^^;;&gt;&lt;&gt;+&gt;_.``` ````..```-&apos;-:+&lt;+rzv*&gt;:=!&lt;;?TFC}fi(L))T;;&gt;Ji(J7LL/_     ```....`-...._+=^:&apos;-.....`..`.`.`.```````````.^&lt;+_ </text></g>
+<rect y="191.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="3.960s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="3.960s"/><set attributeName="opacity" to="0" begin="4.070s"/></rect>
+<clipPath id="r-widget_1786925974935-37"><rect x="20" y="194.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.070s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-37)"><text xml:space="preserve" x="20" y="198.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing"> &apos;,_::::&apos;&apos;&apos;&apos;&apos;:,^=;;;;;=======;&gt;&gt;++!&lt;r&gt;&apos; ```` ``... .&apos;&gt;s||sc/s7vFF(/&lt;)lxxaY5E2wkn7T1Zui|{{|Jz,`    ````--.-.-&apos;-.`&apos;;;;_&apos;---.....`.``````.`.`.`.`...,+!_ </text></g>
+<rect y="195.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.070s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.070s"/><set attributeName="opacity" to="0" begin="4.180s"/></rect>
+<clipPath id="r-widget_1786925974935-38"><rect x="20" y="199.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.180s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-38)"><text xml:space="preserve" x="20" y="202.3" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing"> .:&apos;::&apos;&apos;--&apos;&apos;_,=;&gt;&lt;&lt;&lt;&lt;&gt;;;;==r*+++rrr!!=-``` ``.`..-`.=)Z4AGaFss7LzvLcv{3Cf331Z]][7F1ffi{|Jvc:`     `.`---.-`-:&apos;..`_&lt;^=_&apos;--.-........`..`.`.`.`.``.^!r_ </text></g>
+<rect y="200.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.180s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.180s"/><set attributeName="opacity" to="0" begin="4.290s"/></rect>
+<clipPath id="r-widget_1786925974935-39"><rect x="20" y="203.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.290s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-39)"><text xml:space="preserve" x="20" y="206.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing"> `......-.--&apos;:_,=;;;;====;rT/z!rrcr*r^.`` `` `..---`&gt;i]qPp8$Ge(ss/vT&lt;?{nZoZZZnivFICCI}(T*;-       `.----`...:-.``.^&gt;^,_&apos;---...........`..`.`````.&gt;rc_ </text></g>
+<rect y="204.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.290s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.290s"/><set attributeName="opacity" to="0" begin="4.400s"/></rect>
+<clipPath id="r-widget_1786925974935-40"><rect x="20" y="207.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.400s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-40)"><text xml:space="preserve" x="20" y="210.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing"> `..```.`.`.`.....----&apos;-&apos;&apos;_!vs/ccc*z!:```` `` `.-&apos;.-+|Zqh69VdXbo*Ls({7s+&gt;+++s(3untf13|?&gt;:.        ``.-..````--.``.-=;=^:&apos;&apos;----.-......`````.`.`.-&lt;!r&apos; </text></g>
+<rect y="208.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.400s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.400s"/><set attributeName="opacity" to="0" begin="4.510s"/></rect>
+<clipPath id="r-widget_1786925974935-41"><rect x="20" y="211.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.510s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-41)"><text xml:space="preserve" x="20" y="215.1" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing"> `.`````````.``.`.....-----:*7s//*/?&lt;-``` ``  ``..`&apos;*3w9969VEk]Pxr|}3Zx]www6hPPEZoY[7+:.--``       `.---``` `..```._;==^_&apos;&apos;------.-........`...`&apos;rc!. </text></g>
+<rect y="212.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.510s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.510s"/><set attributeName="opacity" to="0" begin="4.620s"/></rect>
+<clipPath id="r-widget_1786925974935-42"><rect x="20" y="216.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.620s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-42)"><text xml:space="preserve" x="20" y="219.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">  .`.```````-^+rc!&gt;_.....--&apos;,v|szzzz=. ````  ` ````,)j9h4OVGA6jhln+IYZnoZoenooYEPE3/:_==_&apos;.`      ``...`.`````.```.-,;^,,_&apos;&apos;&apos;&apos;---............`..,zL+  </text></g>
+<rect y="217.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.620s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.620s"/><set attributeName="opacity" to="0" begin="4.730s"/></rect>
+<clipPath id="r-widget_1786925974935-43"><rect x="20" y="220.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.730s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-43)"><text xml:space="preserve" x="20" y="223.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">  `.``````._zsL?zLs/c:...---&apos;+FTss?c:`````  ` `  `-!3Eq9OVpOg2zfZ[ur|xqh6PkkPkky1s^&gt;!c!+=_&apos;.      ```...```` ```` `.-_=,_,::&apos;&apos;-----............-;*L^  </text></g>
+<rect y="221.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.730s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.730s"/><set attributeName="opacity" to="0" begin="4.840s"/></rect>
+<clipPath id="r-widget_1786925974935-44"><rect x="20" y="224.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.840s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-44)"><text xml:space="preserve" x="20" y="227.9" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">  `.``````_T(?r/**!L(?&apos;....-&apos;:zFsL?&lt;-``` ``  ` `  :L5EShVVV4Rwr+[lZJ=!Ti}}ffCFTc;c/ssz/c+=_&apos;``    ```...  ` `  ```  `-,,,__:&apos;&apos;-&apos;------.-.....-.:*rr.  </text></g>
+<rect y="225.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.840s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.840s"/><set attributeName="opacity" to="0" begin="4.950s"/></rect>
+<clipPath id="r-widget_1786925974935-45"><rect x="20" y="229.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="4.950s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-45)"><text xml:space="preserve" x="20" y="232.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">  `.`````.&lt;vL*&apos;---&apos;rLv+-...--&apos;;JT?c=`````     `  `=C]qwPhhh9AkF&lt;{[[7+&apos;`-:,^==+*z?LvvTLz*+&gt;=,&apos;`   `````.``        ` `  &apos;,:__:::::::&apos;-----.--.-.-&lt;Ls^   </text></g>
+<rect y="230.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="4.950s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="4.950s"/><set attributeName="opacity" to="0" begin="5.060s"/></rect>
+<clipPath id="r-widget_1786925974935-46"><rect x="20" y="233.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.060s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-46)"><text xml:space="preserve" x="20" y="236.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">   ...```._LJL&gt;&apos;..!vsJ&lt;.....--:!)*!_````  `      .roP96Pqkqh4][zu}1v/=-:^=&lt;c/?LsLv)vLss*+++;,.  ` ````..``  ` `     ` `&apos;^_,_:__::___:&apos;-&apos;--.-.-_?/z&apos;   </text></g>
+<rect y="234.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.060s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.060s"/><set attributeName="opacity" to="0" begin="5.170s"/></rect>
+<clipPath id="r-widget_1786925974935-47"><rect x="20" y="237.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.170s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-47)"><text xml:space="preserve" x="20" y="240.7" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">   `-..````,z*&gt;^-&gt;JLFr-.`....--_c/!-..`` `     ` :{6d4dhkwwh9j[*tusv?&lt;_^;+*/?vvJJJJTLL?**/c&lt;;&apos;` `` `````` `         `  `&apos;_:_,_,^^==^_::::&apos;---:rJ(;    </text></g>
+<rect y="238.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.170s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.170s"/><set attributeName="opacity" to="0" begin="5.280s"/></rect>
+<clipPath id="r-widget_1786925974935-48"><rect x="20" y="241.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.280s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-48)"><text xml:space="preserve" x="20" y="245.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">    .--.````&apos;=_:..&lt;r&gt;.``.....---_+_-.. ` `  `   -7qhdp966kkhPynvs{FIc_^&gt;!*z?T)7FiF7(JvzLv)s/r,. ` ``  `.``       ` ```` `.....---::_,,_:_,:&apos;&apos;&gt;J(?`    </text></g>
+<rect y="242.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.280s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.280s"/><set attributeName="opacity" to="0" begin="5.390s"/></rect>
+<clipPath id="r-widget_1786925974935-49"><rect x="20" y="246.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.390s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-49)"><text xml:space="preserve" x="20" y="249.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">    `&apos;&apos;-`.````..``..``.```....---&apos;...```       :Id4pVhh49qwq62i=^)1(^-^!czLJJJ(7777J))7|iF(Ts;- `  ``` `````   `      ` `       `  `.&apos;,=,:__=)zJ:     </text></g>
+<rect y="247.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.390s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.390s"/><set attributeName="opacity" to="0" begin="5.500s"/></rect>
+<clipPath id="r-widget_1786925974935-50"><rect x="20" y="250.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.500s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-50)"><text xml:space="preserve" x="20" y="253.5" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">     -:&apos;-``.````````````.`.`.-.....-. `      `:C49m%Wmpdq2w94i_ `_r,:_=r?T7|(|F|||ii|iC31Ci{&lt;!,. ``  ` ```   `    ```` `   `     `    `&apos;_=,=vJF=      </text></g>
+<rect y="251.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.500s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.500s"/><set attributeName="opacity" to="0" begin="5.610s"/></rect>
+<clipPath id="r-widget_1786925974935-51"><rect x="20" y="254.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.610s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-51)"><text xml:space="preserve" x="20" y="257.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">      &apos;&apos;:..```````````.`....&apos;&apos;&apos;&apos;-...`    `   ` :(1[aOM@NDKVkF&apos;   `-_^+cL|}II1t1I}C}III[Ze[o?&lt;/!-`  ` `    ` `  ` `   `        `    ` `  `:;L(Ic`      </text></g>
+<rect y="255.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.610s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.610s"/><set attributeName="opacity" to="0" begin="5.720s"/></rect>
+<clipPath id="r-widget_1786925974935-52"><rect x="20" y="258.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.720s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-52)"><text xml:space="preserve" x="20" y="262.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">       :,,-````.````.`...-...-...```` ``    ` ` ``.:+(311t3):   ``-^&lt;?|Iluu[[[l1}{Il5yYZ66Fzc&gt;-     `        `    ` `    `       `     ` .z7f?`       </text></g>
+<rect y="259.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.720s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.720s"/><set attributeName="opacity" to="0" begin="5.830s"/></rect>
+<clipPath id="r-widget_1786925974935-53"><rect x="20" y="263.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.830s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-53)"><text xml:space="preserve" x="20" y="266.3" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">       `_^^&apos;.````````..`.``    `.`.```` `  `        ` ``.:^: `    `_z{loj]axYYxZZxS9OKKO5v,=-   `     ` `       `  ` `     `  `        `-?ii?`        </text></g>
+<rect y="264.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.830s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.830s"/><set attributeName="opacity" to="0" begin="5.940s"/></rect>
+<clipPath id="r-widget_1786925974935-54"><rect x="20" y="267.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="5.940s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-54)"><text xml:space="preserve" x="20" y="270.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">        `,^^_..`.`.`..`      ````.` `` ``   ` `   `          `  `  `&apos;+?Ji3nxyaYet1IIII{L^`          `   ` `      ` `` `           ` ` `&apos;T|C/`         </text></g>
+<rect y="268.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="5.940s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="5.940s"/><set attributeName="opacity" to="0" begin="6.050s"/></rect>
+<clipPath id="r-widget_1786925974935-55"><rect x="20" y="271.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.050s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-55)"><text xml:space="preserve" x="20" y="274.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">          ,;=^-......         ```` ````  ` ` ` ` `   `  ` `            `-_;r*zr!&gt;=:-.`                 ` ``  ``  ````  ` `  ` `      `;7v{r`          </text></g>
+<rect y="272.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.050s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.050s"/><set attributeName="opacity" to="0" begin="6.160s"/></rect>
+<clipPath id="r-widget_1786925974935-56"><rect x="20" y="275.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.160s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-56)"><text xml:space="preserve" x="20" y="279.1" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">          `_&lt;^&gt;_&apos;.-.         ```````````` `        `  `                       `           `          `  ` `.`` ````````          `  .*f7F&gt;            </text></g>
+<rect y="276.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.160s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.160s"/><set attributeName="opacity" to="0" begin="6.270s"/></rect>
+<clipPath id="r-widget_1786925974935-57"><rect x="20" y="280.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.270s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-57)"><text xml:space="preserve" x="20" y="283.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">            &apos;&gt;+&lt;=&apos;. `         `` .``` `  `  ` ` `      ` `   `         `    `     `     `             `` `....```````.    `    `  `=)CIJ:             </text></g>
+<rect y="281.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.270s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.270s"/><set attributeName="opacity" to="0" begin="6.380s"/></rect>
+<clipPath id="r-widget_1786925974935-58"><rect x="20" y="284.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.380s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-58)"><text xml:space="preserve" x="20" y="287.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">             .=+&gt;&gt;:`    `  ` `````````` ` `    `  ` ` `    `     `  `                 `                 ```..-.```.-``` `    `   &apos;zCviz`              </text></g>
+<rect y="285.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.380s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.380s"/><set attributeName="opacity" to="0" begin="6.490s"/></rect>
+<clipPath id="r-widget_1786925974935-59"><rect x="20" y="288.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.490s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-59)"><text xml:space="preserve" x="20" y="291.9" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">               :&gt;&lt;&lt;=-`      `` `.````` ` ` `` `   `  `                 ` `       `  `                   ``.`..&apos;....-.-`        -!|C3J,                </text></g>
+<rect y="289.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.490s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.490s"/><set attributeName="opacity" to="0" begin="6.600s"/></rect>
+<clipPath id="r-widget_1786925974935-60"><rect x="20" y="293.0" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.600s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-60)"><text xml:space="preserve" x="20" y="296.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                `^&gt;;&gt;^-   ` ``..`..``          ` ` `  ` ` `        ` `       `               `          ` ...-&apos;--.--..`     `.&lt;TC{|*`                 </text></g>
+<rect y="294.0" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.600s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.600s"/><set attributeName="opacity" to="0" begin="6.710s"/></rect>
+<clipPath id="r-widget_1786925974935-61"><rect x="20" y="297.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.710s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-61)"><text xml:space="preserve" x="20" y="300.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                  -^&gt;=&gt;=&apos;`` `.....`` ` ` `   `       `   ` `        ``          `      `   `         `   ```.---.--.```   `.+)FJ7z&apos;                   </text></g>
+<rect y="298.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.710s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.710s"/><set attributeName="opacity" to="0" begin="6.820s"/></rect>
+<clipPath id="r-widget_1786925974935-62"><rect x="20" y="301.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.820s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-62)"><text xml:space="preserve" x="20" y="304.7" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                    -^&lt;&gt;+=^-.`.``      `       ` ` `    `  `     `  ` `     `     ` `          `       ``  ``---.--..`` `&apos;r)}iF*:                     </text></g>
+<rect y="302.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.820s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.820s"/><set attributeName="opacity" to="0" begin="6.930s"/></rect>
+<clipPath id="r-widget_1786925974935-63"><rect x="20" y="305.8" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="6.930s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-63)"><text xml:space="preserve" x="20" y="309.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                      -^&gt;!!&gt;^&apos;` ` `  `     ` `      ` `           `  ``` `    `  `           `      `  ` `````.-......`,*TCC7?_                       </text></g>
+<rect y="306.8" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="6.930s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="6.930s"/><set attributeName="opacity" to="0" begin="7.040s"/></rect>
+<clipPath id="r-widget_1786925974935-64"><rect x="20" y="310.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="7.040s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-64)"><text xml:space="preserve" x="20" y="313.2" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                        .^;!&gt;&lt;=,.`  `    `    ` ` `  ` `  `       ``  ```      `      `   `       `  `  ````````-...&apos;r*vT(s/&apos;                         </text></g>
+<rect y="311.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="7.040s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="7.040s"/><set attributeName="opacity" to="0" begin="7.150s"/></rect>
+<clipPath id="r-widget_1786925974935-65"><rect x="20" y="314.3" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="7.150s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-65)"><text xml:space="preserve" x="20" y="317.5" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                          `_^&gt;+!;=,. `    `     `       `         ` ```` `                    ` `    ``` ``. .`.`.;!z7)T*&gt;.                           </text></g>
+<rect y="315.3" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="7.150s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="7.150s"/><set attributeName="opacity" to="0" begin="7.260s"/></rect>
+<clipPath id="r-widget_1786925974935-66"><rect x="20" y="318.6" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="7.260s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-66)"><text xml:space="preserve" x="20" y="321.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                             -^^+!!;,_&apos;``   ` `   ` `           `  ```` `     `   `     `         `  ````.`.``&apos;=&gt;+L*L*!_                              </text></g>
+<rect y="319.6" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="7.260s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="7.260s"/><set attributeName="opacity" to="0" begin="7.370s"/></rect>
+<clipPath id="r-widget_1786925974935-67"><rect x="20" y="322.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="7.370s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-67)"><text xml:space="preserve" x="20" y="326.0" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                -=^=&gt;&gt;=,^,.`    `     ` `      `  ``..`` `  `         `     `` ````````.`..^&lt;&gt;+crc++^                                 </text></g>
+<rect y="323.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="7.370s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="7.370s"/><set attributeName="opacity" to="0" begin="7.480s"/></rect>
+<clipPath id="r-widget_1786925974935-68"><rect x="20" y="327.1" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="7.480s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-68)"><text xml:space="preserve" x="20" y="330.3" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                   -_,^+;+=,^:-`  ` `      `  ` ` ` .`..`           `        `` ``````-,&gt;&lt;;//?r;;_`                                   </text></g>
+<rect y="328.1" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="7.480s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="7.480s"/><set attributeName="opacity" to="0" begin="7.590s"/></rect>
+<clipPath id="r-widget_1786925974935-69"><rect x="20" y="331.4" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="7.590s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-69)"><text xml:space="preserve" x="20" y="334.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                      `_^,^+;&lt;^&apos;_:&apos;.``   `   ` ```` ..````        `          ````-:^=^=r*//;&lt;;&apos;                                       </text></g>
+<rect y="332.4" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="7.590s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="7.590s"/><set attributeName="opacity" to="0" begin="7.700s"/></rect>
+<clipPath id="r-widget_1786925974935-70"><rect x="20" y="335.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="7.700s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-70)"><text xml:space="preserve" x="20" y="338.8" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                          ._^_:^=^^_::,,_.`` ``` ````...` `     `        ``.:=&gt;;^^&gt;+&gt;!&gt;=;&lt;_`                                          </text></g>
+<rect y="336.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="7.700s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="7.700s"/><set attributeName="opacity" to="0" begin="7.810s"/></rect>
+<clipPath id="r-widget_1786925974935-71"><rect x="20" y="339.9" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="7.810s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-71)"><text xml:space="preserve" x="20" y="343.1" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                              `-:_&apos;&apos;^;==&gt;^&apos;-:_^___::-.--.`````...-&apos;:,,^;^_:_+c!r!&gt;_^=,&apos;`                                              </text></g>
+<rect y="340.9" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="7.810s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="7.810s"/><set attributeName="opacity" to="0" begin="7.920s"/></rect>
+<clipPath id="r-widget_1786925974935-72"><rect x="20" y="344.2" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="7.920s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-72)"><text xml:space="preserve" x="20" y="347.4" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                                   `-:_,:--_=;==^^,_:&apos;&apos;---...---&apos;:^==&gt;&lt;&gt;!&lt;^&apos;:=;=,-`                                                   </text></g>
+<rect y="345.2" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="7.920s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="7.920s"/><set attributeName="opacity" to="0" begin="8.030s"/></rect>
+<clipPath id="r-widget_1786925974935-73"><rect x="20" y="348.5" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="8.030s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-73)"><text xml:space="preserve" x="20" y="351.6" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                                         ``-&apos;,,__:::&apos;--&apos;--..-.-.-&apos;&apos;__,^=^_-``                                                         </text></g>
+<rect y="349.5" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="8.030s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="8.030s"/><set attributeName="opacity" to="0" begin="8.140s"/></rect>
+<clipPath id="r-widget_1786925974935-74"><rect x="20" y="352.7" height="4.3" width="0"><animate attributeName="width" from="0" to="330.0" begin="8.140s" dur="0.11s" fill="freeze"/></rect></clipPath>
+<g clip-path="url(#r-widget_1786925974935-74)"><text xml:space="preserve" x="20" y="355.9" fill="#c5ff4a" font-size="3.7" textLength="330.0" lengthAdjust="spacing">                                                                                                                                                      </text></g>
+<rect y="353.7" width="4.0" height="2.3" fill="#c5ff4a" opacity="0"><animate attributeName="x" from="20" to="350.0" begin="8.140s" dur="0.11s" fill="freeze"/><set attributeName="opacity" to="0.85" begin="8.140s"/><set attributeName="opacity" to="0" begin="8.250s"/></rect>
+<line x1="0" y1="357.0" x2="370" y2="357.0" stroke="#252525"/>
+<text x="20" y="376.0" fill="#7d8590" font-size="13">Mekd422@github:~$ whoami <tspan fill="#c5ff4a">Mekdes Assefa</tspan></text>
+<rect x="247" y="364.0" width="8" height="14" fill="#c5ff4a"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
+  
+    </g>
+  
+</svg>
