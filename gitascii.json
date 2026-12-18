@@ -16,13 +16,13 @@
       "locked": false,
       "visible": true,
       "zIndex": 1,
-      "instanceId": "widget_1797597267444_0"
+      "instanceId": "widget_1797597890575_0"
     },
     {
       "widgetId": "bio",
       "name": "Bio Widget",
       "position": {
-        "x": 8,
+        "x": 0,
         "y": 106
       },
       "size": {
@@ -31,13 +31,13 @@
       },
       "config": {
         "customBio": "Software Engineer · AI · Machine Learning",
-        "customBlog": "",
-        "customLocation": "Addis Ababa, ET"
+        "customLocation": "Addis Ababa, ET",
+        "customBlog": ""
       },
       "locked": false,
       "visible": true,
       "zIndex": 3,
-      "instanceId": "widget_1797597267444_2"
+      "instanceId": "widget_1797597890575_2"
     },
     {
       "widgetId": "tech-stack",
@@ -75,7 +75,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 4,
-      "instanceId": "widget_1797597267444_3"
+      "instanceId": "widget_1797597890575_3"
     },
     {
       "widgetId": "github-readme-stats",
@@ -92,7 +92,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 5,
-      "instanceId": "widget_1797597267444_4"
+      "instanceId": "widget_1797597890575_4"
     },
     {
       "widgetId": "streak-stats",
@@ -109,7 +109,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 6,
-      "instanceId": "widget_1797597267444_5"
+      "instanceId": "widget_1797597890575_5"
     },
     {
       "widgetId": "footer",
@@ -126,7 +126,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 7,
-      "instanceId": "widget_1797597267444_6"
+      "instanceId": "widget_1797597890575_6"
     }
   ],
   "globalStyles": {
@@ -143,7 +143,7 @@
   "templateId": "bento_grid",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1797597663997_x5u0d",
-    "updatedAt": "2026-12-18T12:41:08.412Z"
+    "revision": "rev_1797597959162_01os5",
+    "updatedAt": "2026-12-18T12:46:03.611Z"
   }
 }
