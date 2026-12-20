@@ -152,7 +152,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 186.98947502506613;
+        stroke-dashoffset: 188.28008766098745;
       }
     }
   
@@ -179,7 +179,7 @@
 </style>
 <svg fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="descId" x="16" y="44" width="358" height="150" preserveAspectRatio="xMinYMin meet" viewBox="0 0 467 195">
         <title id="titleId">Mekdes Assefa's GitHub Stats, Rank: B-</title>
-        <desc id="descId">Total Stars Earned: 0, Total Commits in 2026 : 305, Total PRs: 43, Total Issues: 0, Contributed to (last year): 3</desc>
+        <desc id="descId">Total Stars Earned: 0, Total Commits in 2026 : 280, Total PRs: 43, Total Issues: 0, Contributed to (last year): 3</desc>
         
 
         
@@ -258,7 +258,7 @@
         x="219.01"
         y="12.5"
         data-testid="commits"
-      >305</text>
+      >280</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
